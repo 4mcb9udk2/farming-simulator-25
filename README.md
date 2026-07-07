@@ -1,0 +1,2 @@
+# farming-simulator-25
+Farming Simulator 25 PC download 2026 — full game Windows 10/11 offline installer
